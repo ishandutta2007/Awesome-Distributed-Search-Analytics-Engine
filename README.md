@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global enterprise search and distributed analytics engine market is estimated at **$15B–$20B+ annually** and growing rapidly with the adoption of hybrid AI/RAG retrieval and real-time log observability. The sector is **moderately fragmented**—while hyperscalers and incumbents (AWS OpenSearch, Elastic, Snowflake) command large enterprise footprints, specialized Rust/C++ search engines (Meilisearch, Typesense, Vespa) and columnar OLAP challengers (ClickHouse) continue to capture significant developer and mid-market share.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
