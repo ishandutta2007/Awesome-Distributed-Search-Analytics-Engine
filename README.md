@@ -1,3 +1,5 @@
+![Awesome Distributed Search & Analytics Engines Banner](assets/banner.svg)
+
 # Awesome Distributed Search & Analytics Engines
 
 ## Top Distributed Search, Vector Retrieval & Real-Time Analytics Ecosystem
