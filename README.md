@@ -16,21 +16,21 @@ This repository tracks the leading **managed SaaS platforms** and **open-source 
 
 Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🚀 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global enterprise search and distributed analytics engine market is estimated at **$15B–$20B+ annually** and growing rapidly with the adoption of hybrid AI/RAG retrieval and real-time log observability. The sector is **moderately fragmented**—while hyperscalers and incumbents (AWS OpenSearch, Elastic, Snowflake) command large enterprise footprints, specialized Rust/C++ search engines (Meilisearch, Typesense, Vespa) and columnar OLAP challengers (ClickHouse) continue to capture significant developer and mid-market share.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,7 +47,7 @@ The global enterprise search and distributed analytics engine market is estimate
 
 
 
-## Open-Source GitHub Projects
+## 🚀 Open-Source GitHub Projects
 
 - **[Elasticsearch (Source Available / AGPL)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   Flagship distributed, RESTful search and analytics engine capable of solving a growing number of horizontal search, vector, and telemetry use cases.
@@ -129,7 +129,7 @@ The global enterprise search and distributed analytics engine market is estimate
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -147,7 +147,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
