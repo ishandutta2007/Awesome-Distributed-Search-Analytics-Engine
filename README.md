@@ -1,41 +1,25 @@
-# Awesome-Distributed-Search-Analytics-Engine
+# Awesome Distributed Search & Analytics Engines
 
-## Top Distributed Search & Analytics Engine Ecosystem
+## Top Distributed Search, Vector Retrieval & Real-Time Analytics Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Full-Text Search, Hybrid Vector Retrieval, Real-Time Log Analytics & Columnar OLAP Engines*  
-
+**Curated List of Managed SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Full-Text Search, Hybrid BM25 + Vector Retrieval, Real-Time Log Analytics & Columnar OLAP Engines*  
 **Last updated: January 2027**
 
+This repository tracks the leading **managed SaaS platforms** and **open-source projects** for **Distributed Search & Analytics Engines**. These systems index, shard, replicate, and query massive volumes of structured, unstructured, and high-dimensional vector data in milliseconds to power enterprise search, AI/RAG retrieval, log observability, e-commerce discovery, and real-time operational analytics.
 
+**Category leaders** include Elasticsearch, Algolia, Typesense Cloud, Meilisearch Cloud, Amazon OpenSearch Service, Vespa Cloud, ClickHouse Cloud, Snowflake, Coveo, and SearchStax (Managed Apache Solr).
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Distributed Search & Analytics Engines**. These tools index, shard, replicate, and query massive volumes of structured, unstructured, and high-dimensional vector data in milliseconds to power enterprise search, log observability, e-commerce discovery, and real-time operational analytics.
+**Open-source emphasis**: This guide features major active projects for self-hosting distributed Lucene, Rust, and C++ search clusters, hybrid BM25 + dense vector retrieval, and high-throughput columnar OLAP engines—ideal for search engineers, data architects, and platform teams building fast, vendor-neutral discovery and analytics infrastructure.
 
-
-
-**Examples** include Elasticsearch, Algolia, Typesense Cloud, Meilisearch Cloud, OpenSearch Service, Vespa Cloud, ClickHouse Cloud, Snowflake, Coveo, and Solr Cloud (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, distributed Lucene/Rust search clusters, hybrid BM25 + vector retrieval, and high-throughput columnar analytical engines — ideal for search engineers, data architects, and platform teams building fast, vendor-neutral discovery and analytics infrastructure.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [SaaS/Hosted Platforms](#saashosted-platforms)
-
 - [Open-Source GitHub Projects](#open-source-github-projects)
-
 - [How to Contribute](#how-to-contribute)
-
 - [Disclaimer](#disclaimer)
 
 
