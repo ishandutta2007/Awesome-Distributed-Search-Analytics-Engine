@@ -63,127 +63,77 @@ The global enterprise search and distributed analytics engine market is estimate
 
 ## Open-Source GitHub Projects
 
-
-
-- **[OpenSearch](https://github.com)**  
-
-  Community-driven, Apache 2.0-licensed distributed search and analytics suite forked from Elasticsearch supporting full-text search, k-NN vector search, and observability.
-
-
-
-- **[Elasticsearch (Source Available / AGPL)](https://github.com)**  
-
+- **[Elasticsearch (Source Available / AGPL)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   Flagship distributed, RESTful search and analytics engine capable of solving a growing number of horizontal search, vector, and telemetry use cases.
 
-
-
-- **[Apache Solr](https://github.com)**  
-
-  Mature, enterprise-grade open-source search platform built on Apache Lucene featuring distributed SolrCloud indexing, faceted navigation, and dense vector search.
-
-
-
-- **[Vespa](https://github.com)**  
-
-  High-performance open-source distributed search and vector database engine engineered for real-time hybrid ranking, ML model evaluation, and billion-scale datasets.
-
-
-
-- **[Typesense](https://github.com)**  
-
-  Fast, typo-tolerant open-source search engine built in C++ designed for instant search-as-you-type, semantic vector search, and simple developer ergonomics.
-
-
-
-- **[Meilisearch](https://github.com)**  
-
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Lightning-fast, hyper-relevant open-source search engine written in Rust offering out-of-the-box typo tolerance, filtering, geo-search, and hybrid AI search.
 
-
-
-- **[Quickwit](https://github.com)**  
-
-  Cloud-native, stateless open-source search engine built in Rust executing sub-second full-text and analytical queries directly on Amazon S3 and object storage.
-
-
-
-- **[ClickHouse](https://github.com)**  
-
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source columnar database management system optimized for real-time analytical queries, full-text inverted indexes, and high-volume log analytics.
 
+- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
+  Cloud-native distributed vector database built for scalable similarity search, hybrid retrieval, and enterprise AI/RAG applications.
 
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  Horizontally scalable, highly available, multi-tenant log aggregation and search system inspired by Prometheus.
 
-- **[Apache Doris](https://github.com)**  
+- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+  High-performance open-source vector similarity search engine with rich payload filtering and sparse+dense hybrid retrieval.
 
-  Modern open-source MPP analytical database featuring inverted text indexes, high-concurrency point lookups, and real-time OLAP analytics.
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+  Fast, typo-tolerant open-source search engine built in C++ designed for instant search-as-you-type, semantic vector search, and simple developer ergonomics.
 
-
-
-- **[StarRocks](https://github.com)**  
-
-  High-performance open-source next-generation MPP database engineered for sub-second multi-table joins, real-time analytics, and direct lakehouse querying.
-
-
-
-- **[Apache Pinot](https://github.com)**  
-
-  Real-time distributed OLAP datastore built for ultra-low-latency user-facing analytical queries, star-tree indexing, and text search over streaming events.
-
-
-
-- **[Apache Druid](https://github.com)**  
-
-  High-performance open-source real-time analytics database designed for fast slice-and-dice queries, time-series aggregations, and streaming ingestion.
-
-
-
-- **[Manticore Search](https://github.com)**  
-
-  Fast open-source C++ search database (successor to Sphinx) featuring SQL syntax, columnar storage, real-time indexing, and low memory overhead.
-
-
-
-- **[ZincSearch](https://github.com)**  
-
+- **[ZincSearch](https://github.com/zincsearch/zincsearch)** [![GitHub stars](https://img.shields.io/github/stars/zincsearch/zincsearch?style=social&color=white)](https://github.com/zincsearch/zincsearch/stargazers)  
   Lightweight open-source search engine written in Go offering an Elasticsearch-compatible ingestion API with a tiny resource footprint.
 
+- **[Apache Druid](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+  High-performance open-source real-time analytics database designed for fast slice-and-dice queries, time-series aggregations, and streaming ingestion.
 
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+  Modern open-source MPP analytical database featuring inverted text indexes, high-concurrency point lookups, and real-time OLAP analytics.
 
-- **[OpenObserve](https://github.com)**  
-
+- **[OpenObserve](https://github.com/OpenObserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/OpenObserve/openobserve?style=social&color=white)](https://github.com/OpenObserve/openobserve/stargazers)  
   Cloud-native open-source observability and log search engine built in Rust storing compressed Parquet files directly in S3/MinIO for massive cost savings.
 
+- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
+  Open-source AI-native vector and hybrid BM25 search database with modular embedding pipelines.
 
-
-- **[Tantivy](https://github.com)**  
-
+- **[Tantivy](https://github.com/tantivy-search/tantivy)** [![GitHub stars](https://img.shields.io/github/stars/tantivy-search/tantivy?style=social&color=white)](https://github.com/tantivy-search/tantivy/stargazers)  
   High-speed open-source full-text search engine library written in Rust (inspired by Apache Lucene) powering modern distributed search systems.
 
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+  Cloud-native, stateless open-source search engine built in Rust executing sub-second full-text and analytical queries directly on Amazon S3 and object storage.
 
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  Community-driven, Apache 2.0-licensed distributed search and analytics suite forked from Elasticsearch supporting full-text search, k-NN vector search, and observability.
 
-- **[Apache Lucene](https://github.com)**  
+- **[Bleve](https://github.com/blevesearch/bleve)** [![GitHub stars](https://img.shields.io/github/stars/blevesearch/bleve?style=social&color=white)](https://github.com/blevesearch/bleve/stargazers)  
+  Embeddable open-source full-text search and indexing library written in Go.
 
-  Foundational, high-performance open-source Java text search and vector indexing library underlying Elasticsearch, OpenSearch, and Apache Solr.
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+  High-performance open-source next-generation MPP database engineered for sub-second multi-table joins, real-time analytics, and direct lakehouse querying.
 
+- **[Sonic](https://github.com/valeriansaliou/sonic)** [![GitHub stars](https://img.shields.io/github/stars/valeriansaliou/sonic?style=social&color=white)](https://github.com/valeriansaliou/sonic/stargazers)  
+  Ultra-lightweight, schema-less open-source search backend optimized for fast autocomplete and identifier lookups.
 
+- **[Vespa](https://github.com/vespa-engine/vespa)** [![GitHub stars](https://img.shields.io/github/stars/vespa-engine/vespa?style=social&color=white)](https://github.com/vespa-engine/vespa/stargazers)  
+  High-performance open-source distributed search and vector database engine engineered for real-time hybrid ranking, ML model evaluation, and billion-scale datasets.
 
-- **[ParadeDB](https://github.com)**  
-
+- **[ParadeDB](https://github.com/paradedb/paradedb)** [![GitHub stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
   Open-source PostgreSQL extension powered by Tantivy bringing Elastic-grade BM25 full-text search, faceted filtering, and hybrid retrieval natively into Postgres.
 
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+  Real-time distributed OLAP datastore built for ultra-low-latency user-facing analytical queries, star-tree indexing, and text search over streaming events.
 
+- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
+  Fast open-source C++ search database (successor to Sphinx) featuring SQL syntax, columnar storage, real-time indexing, and low memory overhead.
 
-### Additional Strong Open-Source Options
+- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
+  Foundational, high-performance open-source Java text search and vector indexing library underlying Elasticsearch, OpenSearch, and Apache Solr.
 
-
-
-- **[Qdrant](https://github.com)** for high-performance open-source vector similarity search with rich payload filtering and sparse+dense hybrid retrieval.
-
-- **[Weaviate](https://github.com)** for open-source AI-native vector and hybrid BM25 search with modular embedding pipelines.
-
-- **[Bleve](https://github.com)** for embeddable open-source full-text search and indexing written in Go.
-
-- **[Sonic](https://github.com)** for ultra-lightweight, schema-less open-source search backend optimized for fast autocomplete and identifier lookups.
+- **[Apache Solr](https://github.com/apache/solr)** [![GitHub stars](https://img.shields.io/github/stars/apache/solr?style=social&color=white)](https://github.com/apache/solr/stargazers)  
+  Mature, enterprise-grade open-source search platform built on Apache Lucene featuring distributed SolrCloud indexing, faceted navigation, and dense vector search.
 
 - Many community **Kubernetes search operators (ECK, OpenSearch Operator, ClickHouse Operator)** and **hybrid RAG retrieval benchmarks**.
 
