@@ -172,3 +172,13 @@ Star the repo if you find it useful!
 **Made for search engineers, data architects, SREs, and open-source builders.**  
 
 Let's make distributed search and analytics engines more open, fast, and scalable.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Distributed-Search-Analytics-Engine&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Distributed-Search-Analytics-Engine&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found this repository helpful, please consider **starring**, **forking**, and **sharing** it with your team and the broader search & analytics community.
+
+☕ **[Sponsor / Buy me a coffee on GitHub](https://github.com/sponsors/ishandutta2007)**
