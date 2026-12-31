@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elasticsearch (Elastic Cloud)](https://elastic.co)**  
-
-  Industry-leading distributed search and analytics platform built on Apache Lucene offering full-text search, hybrid vector retrieval (ESRE), log observability, and SIEM.
-
-
-
-- **[Algolia](https://algolia.com)**  
-
-  Managed API-first search and discovery platform renowned for sub-20ms typo-tolerant instant search, AI neural hashing, and merchandizing rules.
-
-
-
-- **[Typesense Cloud](https://typesense.org)**  
-
-  Managed cloud service for Typesense providing globally distributed, low-latency, typo-tolerant search and vector similarity clusters with zero operational overhead.
-
-
-
-- **[Meilisearch Cloud](https://meilisearch.com)**  
-
-  Fully hosted lightning-fast search engine service delivering instant search-as-you-type, hybrid semantic search, and multi-tenant API keys out of the box.
-
-
-
-- **[Amazon OpenSearch Service](https://amazon.com)**  
-
-  Managed cloud service deploying and scaling OpenSearch clusters with UltraWarm/Cold storage tiering, neural search, and integrated log analytics.
-
-
-
-- **[Vespa Cloud](https://vespa.ai)**  
-
-  Managed big data serving and search engine platform executing real-time hybrid lexical/vector search, tensor computations, and ML model inference at massive scale.
-
-
-
-- **[ClickHouse Cloud](https://clickhouse.com)**  
-
-  Serverless distributed columnar OLAP database service built for sub-second analytical queries, log search, and real-time event aggregation across petabytes.
-
-
-
-- **[Snowflake](https://snowflake.com)**  
-
-  Cloud data platform featuring Search Optimization Service, Cortex Search hybrid retrieval, and elastic multi-cluster analytical compute.
-
-
-
-- **[Coveo](https://coveo.com)**  
-
-  AI-powered enterprise search, relevance, and generative answering platform unifying commerce, workplace, and customer service content indexes.
-
-
-
-- **[SearchStax (Managed Apache Solr)](https://searchstax.com)**  
-
-  Fully managed cloud platform for Apache Solr providing automated SolrCloud scaling, relevance studio tooling, and global disaster recovery.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elasticsearch (Elastic Cloud)](https://elastic.co)** | Industry-leading distributed search and analytics platform built on Apache Lucene offering full-text search, hybrid vector retrieval (ESRE), log observability, and SIEM. | Starts at `$95/mo` (Standard) | 14-day free trial, no CC required |
+| **[Algolia](https://algolia.com)** | Managed API-first search and discovery platform renowned for sub-20ms typo-tolerant instant search, AI neural hashing, and merchandising rules. | Starts at `$0.50/1,000 requests` (Grow) | Up to 10,000 search requests/mo & 1M records |
+| **[Typesense Cloud](https://typesense.org)** | Managed cloud service for Typesense providing globally distributed, low-latency, typo-tolerant search and vector similarity clusters with zero operational overhead. | Starts at `$21.60/mo` (`$0.03/hr`) | 14-day free trial on dedicated clusters |
+| **[Meilisearch Cloud](https://meilisearch.com)** | Fully hosted lightning-fast search engine service delivering instant search-as-you-type, hybrid semantic search, and multi-tenant API keys out of the box. | Starts at `$30/mo` (Build) | 14-day free trial, up to 100K documents |
+| **[Amazon OpenSearch Service](https://aws.amazon.com/opensearch-service/)** | Managed cloud service deploying and scaling OpenSearch clusters with UltraWarm/Cold storage tiering, neural search, and integrated log analytics. | Starts at `$26/mo` (`$0.036/hr` t3.small) | 750 hrs/mo t2/t3.small + 10 GB EBS for 12 months |
+| **[Vespa Cloud](https://vespa.ai)** | Managed big data serving and search engine platform executing real-time hybrid lexical/vector search, tensor computations, and ML model inference at massive scale. | Starts at `$80/mo` (`$0.11/vCPU-hr`) | $300 free credits for 30 days |
+| **[ClickHouse Cloud](https://clickhouse.com)** | Serverless distributed columnar OLAP database service built for sub-second analytical queries, log search, and real-time event aggregation across petabytes. | Starts at `$50/mo` (Basic) | $300 free credits for 30 days |
+| **[Snowflake](https://snowflake.com)** | Cloud data platform featuring Search Optimization Service, Cortex Search hybrid retrieval, and elastic multi-cluster analytical compute. | Starts at `$2/credit` (`~$40/mo` min) | $400 free credits for 30-day trial |
+| **[Coveo](https://coveo.com)** | AI-powered enterprise search, relevance, and generative answering platform unifying commerce, workplace, and customer service content indexes. | Starts at `$1,500/mo` (Pro) | 30-day free trial (sandbox environment) |
+| **[SearchStax (Managed Apache Solr)](https://searchstax.com)** | Fully managed cloud platform for Apache Solr providing automated SolrCloud scaling, relevance studio tooling, and global disaster recovery. | Starts at `$49/mo` (Managed Solr) | 14-day free trial, no CC required |
 
 
 
